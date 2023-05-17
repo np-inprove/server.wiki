@@ -1,5 +1,3 @@
-## Deployment
-
 The iNProve server can be deployed as a normal Docker image.
 
 Alternatively, you can also host it on fly.io.
@@ -23,7 +21,7 @@ have setup the `fly` CLI and is authenticated.
    Do not deploy first.
 
     ```shell
-    fly launch --no-deploy
+    fly launch --no-deploy --dockerfile build/docker/Dockerfile
     ```
 
 3. Attach PostgreSQL database
